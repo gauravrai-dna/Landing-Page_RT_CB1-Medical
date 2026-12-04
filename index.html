@@ -74,14 +74,13 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdro
 .video-head h3{font-size:1.6rem;margin-bottom:4px}.video-head p{color:var(--muted)}
 
 /* trust strip */
-.strip{background:var(--green);color:var(--white);padding:20px 0}
-.strip-grid{display:grid;grid-template-columns:repeat(4,1fr)}
-.st{display:flex;align-items:center;justify-content:center;gap:16px;padding:6px 20px;border-left:1px solid rgba(255,255,255,.18)}
-.st:first-child{border-left:0}
-.st-ic{flex:none;width:50px;height:50px;border-radius:50%;border:1.5px solid rgba(255,255,255,.4);display:grid;place-items:center;transition:background .3s,color .3s}
-.st:hover .st-ic{background:#fff;color:var(--green)}
-.st strong{display:block;font-family:'Josefin Sans',sans-serif;font-size:1.6rem;line-height:1.1}
-.st div>span{font-size:.85rem;opacity:.85}
+.strip{background:var(--bg);padding:36px 0}
+.strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.st{background:#fff;border:1px solid var(--green-light);border-radius:16px;padding:26px 20px;text-align:center;transition:transform .3s,box-shadow .3s}
+.st:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(75,94,92,.12)}
+.st strong{display:block;font-family:'Josefin Sans',sans-serif;font-size:2.1rem;font-weight:500;color:var(--green);line-height:1.1;margin-bottom:6px}
+.st span{font-size:.88rem;color:var(--muted)}
+.st strong span{font-size:inherit;color:inherit}
 
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
@@ -166,10 +165,10 @@ footer h4{font-family:'Josefin Sans',sans-serif;font-size:1.25rem;font-weight:50
 .accred b{font-size:1.3rem;font-style:italic;border:2px solid #fff;padding:0 6px;margin-right:6px}
 .wa{position:fixed;right:24px;bottom:24px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:70;border:0;transition:transform .2s}
 .wa:hover{transform:scale(1.08)}
-@media (max-width:900px){.st{justify-content:flex-start;border-left:0;padding:10px 0}.simon-grid{grid-template-columns:1fr;gap:28px}.hero{padding:70px 0 40px}.hero::before{background:rgba(20,24,22,.7)}.step::after{display:none}.faq-grid{grid-template-columns:1fr;gap:32px}.faq-intro{position:static}.foot-grid{grid-template-columns:1fr;gap:20px}.wa{bottom:96px}}
+@media (max-width:900px){.simon-grid{grid-template-columns:1fr;gap:28px}.hero{padding:70px 0 40px}.hero::before{background:rgba(20,24,22,.7)}.step::after{display:none}.faq-grid{grid-template-columns:1fr;gap:32px}.faq-intro{position:static}.foot-grid{grid-template-columns:1fr;gap:20px}.wa{bottom:96px}}
 
 .mobile-cta{display:none}
-@media (max-width:900px){.st{justify-content:flex-start;border-left:0;padding:10px 0}.simon-grid{grid-template-columns:1fr;gap:28px}.hero{padding:70px 0 40px}.hero::before{background:rgba(20,24,22,.7)}.step::after{display:none}.faq-grid{grid-template-columns:1fr;gap:32px}.faq-intro{position:static}
+@media (max-width:900px){.simon-grid{grid-template-columns:1fr;gap:28px}.hero{padding:70px 0 40px}.hero::before{background:rgba(20,24,22,.7)}.step::after{display:none}.faq-grid{grid-template-columns:1fr;gap:32px}.faq-intro{position:static}
   .vid-grid{grid-template-columns:1fr}
   .steps,.price-grid,.review-grid{grid-template-columns:1fr}
   .cond-grid,.strip-grid{grid-template-columns:repeat(2,1fr)}
@@ -188,7 +187,7 @@ footer h4{font-family:'Josefin Sans',sans-serif;font-size:1.25rem;font-weight:50
 .trust-meta{font-size:.88rem}
 .trust-link{margin-top:auto;color:var(--green);font-weight:600;text-decoration:none}
 
-@media (max-width:900px){.st{justify-content:flex-start;border-left:0;padding:10px 0}.simon-grid{grid-template-columns:1fr;gap:28px}.hero{padding:70px 0 40px}.hero::before{background:rgba(20,24,22,.7)}.step::after{display:none}.faq-grid{grid-template-columns:1fr;gap:32px}.faq-intro{position:static}.trust-grid{grid-template-columns:1fr}}
+@media (max-width:900px){.simon-grid{grid-template-columns:1fr;gap:28px}.hero{padding:70px 0 40px}.hero::before{background:rgba(20,24,22,.7)}.step::after{display:none}.faq-grid{grid-template-columns:1fr;gap:32px}.faq-intro{position:static}.trust-grid{grid-template-columns:1fr}}
 .slider{display:flex;align-items:center;justify-content:center;gap:24px;max-width:960px;margin:0 auto}
 .s-card{flex:1;overflow:hidden;background:#fff;border:1px solid var(--green-light);border-radius:20px;box-shadow:0 14px 40px rgba(75,94,92,.12);position:relative}
 .s-track{display:flex;transition:transform .7s cubic-bezier(.65,0,.35,1)}
@@ -278,10 +277,10 @@ END HERO -->
 <!-- STRIP -->
 <div class="strip">
   <div class="container strip-grid">
-    <div class="st"><span class="st-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></span><div><strong><span class="count" data-to="4.5" data-dec="1">4.5</span>/5</strong><span>1,028+ Google reviews</span></div></div>
-    <div class="st"><span class="st-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></span><div><strong>CQC</strong><span>Registered clinic</span></div></div>
-    <div class="st"><span class="st-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></span><div><strong>&pound;<span class="count" data-to="50" data-dec="0">50</span></strong><span>Money-back consultation</span></div></div>
-    <div class="st"><span class="st-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21.2l8.8-8.8a5.5 5.5 0 0 0 0-7.8z"/></svg></span><div><strong>Free</strong><span>Follow-up care for life</span></div></div>
+    <div class="st"><strong><span class="count" data-to="4.5" data-dec="1">4.5</span>/5</strong><span>1,028+ Google reviews</span></div>
+    <div class="st"><strong>CQC</strong><span>Registered clinic</span></div>
+    <div class="st"><strong>&pound;<span class="count" data-to="50" data-dec="0">50</span></strong><span>Money-back consultation</span></div>
+    <div class="st"><strong>Free</strong><span>Follow-up care for life</span></div>
   </div>
 </div>
 

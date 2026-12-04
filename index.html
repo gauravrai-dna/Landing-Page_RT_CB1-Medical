@@ -126,18 +126,18 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdro
 
 /* faq */
 .faq{background:var(--bg)}
-.faq-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:72px;align-items:start}
-.faq-intro{position:sticky;top:110px}
+.faq-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:64px;align-items:center}
+.faq-intro{}
 .faq-intro p{color:var(--muted);margin-bottom:28px}
 .faq-contact{margin-top:18px;font-size:.92rem}
 .faq-contact a{color:var(--green);font-weight:600}
 .faq-list{border-top:1px solid var(--green-light)}
-details{border-bottom:1px solid var(--green-light);padding:24px 0}
-summary{cursor:pointer;font-family:'Josefin Sans',sans-serif;font-size:1.25rem;color:var(--green);list-style:none;display:flex;justify-content:space-between;align-items:center;gap:24px}
+details{border-bottom:1px solid var(--green-light);padding:20px 0}
+summary{cursor:pointer;font-family:'Montserrat',sans-serif;font-weight:600;font-size:1.05rem;color:var(--green);list-style:none;display:flex;justify-content:space-between;align-items:center;gap:24px}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";flex:none;width:36px;height:36px;border-radius:50%;border:1.5px solid var(--green);display:grid;place-items:center;font-family:Montserrat,sans-serif;font-size:1.2rem;transition:transform .3s,background .3s,color .3s}
-details[open] summary::after{transform:rotate(45deg);background:var(--green);color:#fff}
-summary:hover::after{background:var(--green);color:#fff}
+summary::after{content:"";flex:none;width:34px;height:34px;border-radius:50%;border:1.5px solid var(--green);background:linear-gradient(currentColor,currentColor) center/12px 1.5px no-repeat,linear-gradient(currentColor,currentColor) center/1.5px 12px no-repeat;transition:transform .3s,background-color .3s,color .3s}
+details[open] summary::after{transform:rotate(45deg);background-color:var(--green);color:#fff}
+summary:hover::after{background-color:var(--green);color:#fff}
 details p{margin-top:14px;color:var(--muted);max-width:640px}
 
 /* cta */

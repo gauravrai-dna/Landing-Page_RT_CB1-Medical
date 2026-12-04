@@ -125,13 +125,19 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdro
 .price p{margin-top:12px;font-size:.92rem}
 
 /* faq */
-.faq{background:var(--bg)}
+.faq{background:#fff;border-top:1px solid var(--green-light)}
 .faq-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:64px;align-items:center}
 .faq-intro{}
-.faq-intro p{color:var(--muted);margin-bottom:28px}
+.faq-intro>p{color:var(--muted);margin-bottom:28px}
+.help-card{border-top:1px solid var(--green-light);padding-top:24px}
+.help-card h3{font-size:1.15rem;margin-bottom:4px}
+.help-card p{color:var(--muted);font-size:.95rem;margin-bottom:18px}
+.help-line{display:flex;align-items:center;gap:10px;color:var(--green);text-decoration:none;font-weight:600;margin-bottom:10px}
+.help-line:hover{opacity:.8}
+.help-card .btn{margin-top:12px}
 .faq-contact{margin-top:18px;font-size:.92rem}
 .faq-contact a{color:var(--green);font-weight:600}
-.faq-list{border-top:1px solid var(--green-light)}
+.faq-list{border-top:1px solid var(--green-light);max-width:860px;margin:32px auto 40px}
 details{border-bottom:1px solid var(--green-light);padding:20px 0}
 summary{cursor:pointer;font-family:'Montserrat',sans-serif;font-weight:600;font-size:1.05rem;color:var(--green);list-style:none;display:flex;justify-content:space-between;align-items:center;gap:24px}
 summary::-webkit-details-marker{display:none}
@@ -396,13 +402,10 @@ END PRICING -->
 
 <!-- FAQ -->
 <section class="faq">
-  <div class="container faq-grid">
-    <div class="faq-intro">
+  <div class="container">
+    <div class="center">
       <span class="eyebrow">FAQs</span>
       <h2 class="sec-title">Your questions answered</h2>
-      <p>Everything you need to know before you start. Can't find your answer? Our friendly team is here to help.</p>
-      <a class="btn" href="https://patient.cb1medical.com/login">Check Your Eligibility</a>
-      <p class="faq-contact">Or call us on <a href="tel:01162731233">0116 273 1233</a></p>
     </div>
     <div class="faq-list">
       <details><summary>Is CB1 Medical regulated?</summary><p>Yes. CB1 Medical is registered with and regulated by the Care Quality Commission (CQC), and prescriptions are dispensed by a GPhC-registered UK pharmacy.</p></details>
@@ -412,6 +415,7 @@ END PRICING -->
       <details><summary>Are there any other costs?</summary><p>Your specialist will explain any further costs clearly before you decide to go ahead. Follow-up appointments are free.</p></details>
       <details><summary>How is my prescription delivered?</summary><p>Your prescription is dispensed by a registered UK pharmacy and delivered discreetly to your home by tracked courier.</p></details>
     </div>
+    <div class="center"><a class="btn" href="https://patient.cb1medical.com/login">Check Your Eligibility</a></div>
   </div>
 </section>
 

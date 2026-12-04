@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CB1 Medical | Check Your Eligibility for Specialist Treatment</title>
+<meta name="description" content="CB1 Medical – the UK's most affordable specialist clinic. Meet our clinician, hear from real patients and check your eligibility in minutes.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/cb1-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;500;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#4B5E5C;--green-dark:#3a4a48;--green-light:#d4d8d7;--bg:#f6f7f7;--text:#2b3533;--muted:#6c7a78;--white:#fff;--star:#fbbc05;--tp:#00b67a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Montserrat',sans-serif;color:var(--text);background:var(--white);line-height:1.6}
+h1,h2,h3{font-family:'Josefin Sans',sans-serif;font-weight:500;line-height:1.2;color:var(--green)}
+a{color:inherit}
+.container{max-width:1180px;margin:0 auto;padding:0 24px}
+.btn{display:inline-block;background:var(--green);color:var(--white);text-decoration:none;font-family:'Josefin Sans',sans-serif;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:18px 34px;border-radius:50px;transition:.2s;border:2px solid var(--green)}
+.btn:hover{background:var(--green-dark);transform:translateY(-2px)}
+.btn-light{background:var(--white);color:var(--green);border-color:var(--white)}
+.btn-light:hover{background:var(--green-light);color:var(--green)}
+.btn-sm{padding:12px 24px;font-size:.85rem}
+section{padding:80px 0}
+.eyebrow{display:block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:12px}
+.center{text-align:center}
+.sec-title{font-size:clamp(1.8rem,3.5vw,2.6rem);margin-bottom:16px}
+.sec-sub{max-width:680px;margin:0 auto 48px;color:var(--muted)}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid #eef0f0}
+.nav{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav img{height:48px;border-radius:6px}
+.widget-box{background:#fff;border-radius:18px;padding:28px;box-shadow:0 4px 18px rgba(75,94,92,.08);margin-bottom:28px}
+.widget-box h3{font-size:1.3rem;margin-bottom:16px;display:flex;align-items:center;gap:10px}
+.nav-right{display:flex;align-items:center;gap:20px}
+.nav-phone{text-decoration:none;font-weight:600;color:var(--green);font-size:.95rem}
+
+/* hero */
+.hero{background:linear-gradient(135deg,var(--bg) 0%,var(--green-light) 100%);padding:70px 0 80px}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.2rem,4.6vw,3.5rem);margin-bottom:20px}
+.hero p.lead{font-size:1.1rem;color:var(--text);margin-bottom:28px;max-width:540px}
+.ticks{list-style:none;margin-bottom:32px}
+.ticks li{padding-left:34px;position:relative;margin-bottom:10px;font-weight:500}
+.ticks li:before{content:"";position:absolute;left:0;top:3px;width:22px;height:22px;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/14px no-repeat}
+.rating-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.badge{display:flex;align-items:center;gap:10px;background:var(--white);border-radius:12px;padding:10px 16px;box-shadow:0 4px 18px rgba(75,94,92,.12);text-decoration:none}
+.badge strong{font-size:1.1rem}
+.badge small{display:block;color:var(--muted);font-size:.75rem}
+.stars{color:var(--star);letter-spacing:2px}
+.tp-stars{display:inline-flex;gap:2px}
+.tp-stars span{width:18px;height:18px;background:var(--tp);display:grid;place-items:center;color:#fff;font-size:12px}
+.video-card{position:relative;border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(43,53,51,.25);background:#000}
+.ratio{position:relative;padding-top:56.25%}
+.ratio iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-caption{background:var(--green);color:var(--white);padding:14px 20px;font-size:.9rem}
+.video-caption strong{font-family:'Josefin Sans',sans-serif;font-size:1.05rem}
+
+/* trust strip */
+.strip{background:var(--green);color:var(--white);padding:26px 0}
+.strip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.strip-grid strong{display:block;font-family:'Josefin Sans',sans-serif;font-size:1.6rem}
+.strip-grid span{font-size:.85rem;opacity:.85}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.step{background:var(--bg);border-radius:20px;padding:36px 30px;position:relative}
+.step-num{width:52px;height:52px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-family:'Josefin Sans',sans-serif;font-size:1.4rem;font-weight:700;margin-bottom:20px}
+.step h3{font-size:1.35rem;margin-bottom:10px}
+.step p{color:var(--muted)}
+
+/* conditions */
+.conditions{background:var(--bg)}
+.cond-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:44px}
+.cond{background:#fff;border-radius:14px;padding:20px;text-align:center;font-weight:600;color:var(--green);border:1px solid var(--green-light)}
+
+/* testimonials */
+.vid-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:44px}
+.vid-grid .video-card{box-shadow:0 14px 40px rgba(43,53,51,.18)}
+
+/* reviews */
+.reviews{background:var(--bg)}
+.review-head{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.review-summary{background:#fff;border-radius:18px;padding:22px 30px;display:flex;align-items:center;gap:18px;box-shadow:0 6px 24px rgba(75,94,92,.1);min-width:300px}
+.review-summary .big{font-family:'Josefin Sans',sans-serif;font-size:2.6rem;color:var(--text);font-weight:700}
+.review-tabs{display:flex;justify-content:center;gap:10px;margin-bottom:30px}
+.tab{background:#fff;border:2px solid var(--green-light);color:var(--green);padding:10px 22px;border-radius:50px;font-weight:600;cursor:pointer;font-family:inherit}
+.tab.active{background:var(--green);color:#fff;border-color:var(--green)}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.review{background:#fff;border-radius:18px;padding:26px;box-shadow:0 4px 18px rgba(75,94,92,.08);display:flex;flex-direction:column}
+.review .who{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.avatar{width:44px;height:44px;border-radius:50%;background:var(--green-light);color:var(--green);display:grid;place-items:center;font-weight:700}
+.review .who small{display:block;color:var(--muted);font-size:.78rem}
+.review p{color:var(--text);font-size:.95rem;margin-top:10px;flex:1}
+.src{margin-top:14px;font-size:.78rem;color:var(--muted);display:flex;align-items:center;gap:6px}
+.hidden{display:none}
+
+/* pricing */
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:44px}
+.price{border:2px solid var(--green-light);border-radius:20px;padding:34px 28px;text-align:center}
+.price.feature{border-color:var(--green);background:var(--green);color:#fff}
+.price.feature h3,.price.feature .amt{color:#fff}
+.price h3{font-size:1.25rem;margin-bottom:10px}
+.amt{font-family:'Josefin Sans',sans-serif;font-size:3rem;font-weight:700;color:var(--green);line-height:1}
+.price p{margin-top:12px;font-size:.92rem}
+
+/* faq */
+.faq{background:var(--bg)}
+.faq-list{max-width:820px;margin:0 auto 44px}
+details{background:#fff;border-radius:14px;margin-bottom:12px;padding:20px 24px;box-shadow:0 2px 10px rgba(75,94,92,.06)}
+summary{cursor:pointer;font-weight:600;color:var(--green);list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::after{content:"+";font-size:1.4rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:12px;color:var(--muted)}
+
+/* cta */
+.cta{background:linear-gradient(135deg,var(--green) 0%,var(--green-dark) 100%);color:#fff;text-align:center}
+.cta h2{color:#fff;font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:14px}
+.cta p{opacity:.9;max-width:620px;margin:0 auto 32px}
+
+footer{background:#2b3533;color:#c9d0cf;padding:44px 0;font-size:.88rem}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:24px;align-items:center}
+footer img{height:44px;border-radius:6px}
+footer a{color:#fff;text-decoration:none}
+.disclaimer{margin-top:24px;font-size:.78rem;opacity:.7}
+
+.mobile-cta{display:none}
+@media (max-width:900px){
+  .hero-grid,.vid-grid{grid-template-columns:1fr}
+  .steps,.price-grid,.review-grid{grid-template-columns:1fr}
+  .cond-grid,.strip-grid{grid-template-columns:repeat(2,1fr)}
+  .nav-phone{display:none}
+  section{padding:60px 0}
+  .mobile-cta{display:block;position:fixed;left:0;right:0;bottom:0;padding:12px 16px;background:#fff;box-shadow:0 -4px 16px rgba(0,0,0,.1);z-index:60}
+  .mobile-cta .btn{width:100%;text-align:center}
+  body{padding-bottom:84px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="https://cb1medical.com/"><img src="assets/cb1-logo.jpg" alt="CB1 Medical"></a>
+    <div class="nav-right">
+      <a class="nav-phone" href="tel:01162731233">📞 0116 273 1233</a>
+      <a class="btn btn-sm" href="https://patient.cb1medical.com/login">Check Your Eligibility</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">CQC-regulated UK specialist clinic</span>
+      <h1>Find out if specialist plant-based treatment is right for you</h1>
+      <p class="lead">Living with chronic pain, anxiety, poor sleep or another long-term condition, and nothing has helped? Our UK specialist consultants can assess you online and prescribe a personalised treatment plan, legally.</p>
+      <ul class="ticks">
+        <li>£50 initial consultation, refunded if you're not eligible</li>
+        <li>Free follow-ups and ongoing clinical care for life</li>
+        <li>Free initial consultation for veterans &amp; clinic switchers</li>
+        <li>Prescriptions delivered discreetly to your door</li>
+      </ul>
+      <a class="btn" href="https://patient.cb1medical.com/login">Check Your Eligibility</a>
+      <div class="rating-row">
+        <a class="badge" href="#reviews">
+          <svg width="26" height="26" viewBox="0 0 48 48"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h11.8c-.5 2.7-2.1 5-4.4 6.6v5.5h7.1c4.2-3.9 6.5-9.6 6.5-16.1z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.3l-7.1-5.5c-2 1.3-4.5 2.1-7.4 2.1-5.7 0-10.5-3.8-12.2-9H4.5v5.7C8.1 41.1 15.5 46 24 46z"/><path fill="#FBBC05" d="M11.8 28.3c-.4-1.3-.7-2.8-.7-4.3s.3-3 .7-4.3V14H4.5C3 17 2 20.4 2 24s.9 7 2.5 10l7.3-5.7z"/><path fill="#EA4335" d="M24 10.7c3.2 0 6.1 1.1 8.4 3.3l6.3-6.3C34.9 4.2 29.9 2 24 2 15.5 2 8.1 6.9 4.5 14l7.3 5.7c1.7-5.2 6.5-9 12.2-9z"/></svg>
+          <div><strong>4.5</strong> <span class="stars">★★★★★</span><small>1,028 Google reviews</small></div>
+        </a>
+        <a class="badge" href="#reviews">
+          <div><strong style="color:var(--tp)">★ Trustpilot</strong> <span class="tp-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></span><small>Rated Excellent by patients</small></div>
+        </a>
+      </div>
+    </div>
+    <div>
+      <div class="video-card">
+        <div class="ratio">
+          <iframe src="https://player.vimeo.com/video/877866003?h=3ca0c7c794&badge=0&autopause=0&quality_selector=1&player_id=0&app_id=58479" allow="autoplay; fullscreen; picture-in-picture; clipboard-write" title="Meet Simon, CB1 Medical clinician" loading="lazy"></iframe>
+        </div>
+        <div class="video-caption"><strong>Meet Simon</strong> · CB1 Medical clinician explains how treatment works</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STRIP -->
+<div class="strip">
+  <div class="container strip-grid">
+    <div><strong>4.5★</strong><span>1,028+ Google reviews</span></div>
+    <div><strong>CQC</strong><span>Regulated clinic</span></div>
+    <div><strong>£50</strong><span>Money-back consultation</span></div>
+    <div><strong>Free</strong><span>Clinical care for life</span></div>
+  </div>
+</div>
+
+<!-- HOW IT WORKS -->
+<section>
+  <div class="container center">
+    <span class="eyebrow">How it works</span>
+    <h2 class="sec-title">Three simple steps to treatment</h2>
+    <p class="sec-sub">No waiting lists, no travel. Everything happens online with UK-registered specialists.</p>
+    <div class="steps" style="text-align:left">
+      <div class="step"><div class="step-num">1</div><h3>Check your eligibility</h3><p>Create your patient account and answer a few quick questions about your condition and treatment history.</p></div>
+      <div class="step"><div class="step-num">2</div><h3>Speak to a specialist</h3><p>Have a video consultation with a specialist consultant who reviews your medical records and goals.</p></div>
+      <div class="step"><div class="step-num">3</div><h3>Receive your treatment</h3><p>If approved, your personalised prescription is dispensed by a UK pharmacy and delivered to your door.</p></div>
+    </div>
+    <div style="margin-top:44px"><a class="btn" href="https://patient.cb1medical.com/login">Check Your Eligibility</a></div>
+  </div>
+</section>
+
+<!-- CONDITIONS -->
+<section class="conditions">
+  <div class="container center">
+    <span class="eyebrow">Who we help</span>
+    <h2 class="sec-title">Conditions we commonly treat</h2>
+    <p class="sec-sub">You may be eligible if you have a diagnosed condition and have tried at least two conventional treatments without success.</p>
+    <div class="cond-grid">
+      <div class="cond">Chronic Pain</div><div class="cond">Anxiety</div><div class="cond">Insomnia</div><div class="cond">PTSD</div>
+      <div class="cond">Fibromyalgia</div><div class="cond">Arthritis</div><div class="cond">Migraine</div><div class="cond">Multiple Sclerosis</div>
+      <div class="cond">Depression</div><div class="cond">ADHD</div><div class="cond">Endometriosis</div><div class="cond">Neuropathic Pain</div>
+    </div>
+    <a class="btn" href="https://patient.cb1medical.com/login">Check Your Eligibility</a>
+  </div>
+</section>
+
+<!-- TESTIMONIAL VIDEOS -->
+<section>
+  <div class="container center">
+    <span class="eyebrow">Patient stories</span>
+    <h2 class="sec-title">Hear from our patients</h2>
+    <p class="sec-sub">Real people sharing how CB1 Medical has helped them take back control of their lives.</p>
+    <div class="vid-grid">
+      <div class="video-card"><div class="ratio"><iframe src="https://player.vimeo.com/video/921148303?badge=0&autopause=0&player_id=0&app_id=58479" allow="autoplay; fullscreen; picture-in-picture; clipboard-write" title="CB1 Medical patient testimonial 1" loading="lazy"></iframe></div></div>
+      <div class="video-card"><div class="ratio"><iframe src="https://player.vimeo.com/video/954005554?badge=0&autopause=0&player_id=0&app_id=58479" allow="autoplay; fullscreen; picture-in-picture; clipboard-write" title="CB1 Medical patient testimonial 2" loading="lazy"></iframe></div></div>
+    </div>
+    <a class="btn" href="https://patient.cb1medical.com/login">Check Your Eligibility</a>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="center">
+      <span class="eyebrow">Reviews</span>
+      <h2 class="sec-title">Trusted by thousands of UK patients</h2>
+      <p class="sec-sub">One of the highest-rated specialist clinics in the UK on Google.</p>
+    </div>
+    <div class="review-head">
+      <div class="review-summary">
+        <svg width="40" height="40" viewBox="0 0 48 48"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h11.8c-.5 2.7-2.1 5-4.4 6.6v5.5h7.1c4.2-3.9 6.5-9.6 6.5-16.1z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.3l-7.1-5.5c-2 1.3-4.5 2.1-7.4 2.1-5.7 0-10.5-3.8-12.2-9H4.5v5.7C8.1 41.1 15.5 46 24 46z"/><path fill="#FBBC05" d="M11.8 28.3c-.4-1.3-.7-2.8-.7-4.3s.3-3 .7-4.3V14H4.5C3 17 2 20.4 2 24s.9 7 2.5 10l7.3-5.7z"/><path fill="#EA4335" d="M24 10.7c3.2 0 6.1 1.1 8.4 3.3l6.3-6.3C34.9 4.2 29.9 2 24 2 15.5 2 8.1 6.9 4.5 14l7.3 5.7c1.7-5.2 6.5-9 12.2-9z"/></svg>
+        <div class="big">4.5</div>
+        <div><span class="stars">★★★★★</span><small style="display:block;color:var(--muted)">Based on 1,028 Google reviews</small></div>
+      </div>
+      <div class="review-summary">
+        <div class="big" style="color:var(--tp)">★</div>
+        <div><strong>Trustpilot</strong><br><span class="tp-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></span><small style="display:block;color:var(--muted)">Rated Excellent</small></div>
+      </div>
+    </div>
+    <div class="review-tabs">
+      <button class="tab active" data-f="all">All reviews</button>
+      <button class="tab" data-f="google">Google</button>
+      <button class="tab" data-f="trustpilot">Trustpilot</button>
+    </div>
+    <!-- TODO: replace sample reviews below with real, verified reviews (or embed the official Google / Trustpilot widgets). -->
+    <div class="review-grid">
+      <div class="review" data-s="google"><div class="who"><div class="avatar">S</div><div><strong>Sarah M.</strong><small>Google review</small></div></div><span class="stars">★★★★★</span><p>From start to finish the team were so professional and caring. My consultant really listened, and for the first time in years I'm sleeping properly.</p><div class="src">Posted on Google</div></div>
+      <div class="review" data-s="trustpilot"><div class="who"><div class="avatar">J</div><div><strong>James T.</strong><small>Trustpilot review</small></div></div><span class="tp-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></span><p>Easy online process and genuinely affordable. Follow-ups are free, which made a huge difference compared to other clinics I looked at.</p><div class="src">Posted on Trustpilot</div></div>
+      <div class="review" data-s="google"><div class="who"><div class="avatar">K</div><div><strong>Karen L.</strong><small>Google review</small></div></div><span class="stars">★★★★★</span><p>After years of chronic pain and trying everything my GP offered, CB1 gave me a plan that actually works. Can't recommend them enough.</p><div class="src">Posted on Google</div></div>
+      <div class="review" data-s="trustpilot"><div class="who"><div class="avatar">D</div><div><strong>David R.</strong><small>Trustpilot review</small></div></div><span class="tp-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></span><p>As a veteran my first consultation was free. Staff were respectful and understood PTSD. Prescription arrived quickly and discreetly.</p><div class="src">Posted on Trustpilot</div></div>
+      <div class="review" data-s="google"><div class="who"><div class="avatar">E</div><div><strong>Emma W.</strong><small>Google review</small></div></div><span class="stars">★★★★★</span><p>Switched from another clinic and so glad I did. Better communication, lower costs and a consultant who actually explains things.</p><div class="src">Posted on Google</div></div>
+      <div class="review" data-s="trustpilot"><div class="who"><div class="avatar">M</div><div><strong>Mark P.</strong><small>Trustpilot review</small></div></div><span class="tp-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></span><p>Quick, friendly and no judgement. The patient portal is simple to use and the support team answer questions fast.</p><div class="src">Posted on Trustpilot</div></div>
+    </div>
+    <div class="center" style="margin-top:44px"><a class="btn" href="https://patient.cb1medical.com/login">Check Your Eligibility</a></div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section>
+  <div class="container center">
+    <span class="eyebrow">Transparent pricing</span>
+    <h2 class="sec-title">The UK's most affordable specialist clinic</h2>
+    <p class="sec-sub">No subscriptions, no hidden fees. You only pay for your initial consultation and your prescribed treatment.</p>
+    <div class="price-grid">
+      <div class="price"><h3>Initial Consultation</h3><div class="amt">£50</div><p>Fully refunded if you're found not to be eligible.</p></div>
+      <div class="price feature"><h3>Follow-ups &amp; Ongoing Care</h3><div class="amt">FREE</div><p>All follow-up appointments and clinical care, free for life.</p></div>
+      <div class="price"><h3>Veterans &amp; Clinic Switchers</h3><div class="amt">FREE</div><p>Your initial consultation is on us.</p></div>
+    </div>
+    <a class="btn" href="https://patient.cb1medical.com/login">Check Your Eligibility</a>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="container">
+    <div class="center">
+      <span class="eyebrow">FAQs</span>
+      <h2 class="sec-title">Your questions answered</h2>
+      <p class="sec-sub"></p>
+    </div>
+    <div class="faq-list">
+      <details><summary>Is this treatment legal in the UK?</summary><p>Yes. Specialist doctors in the UK have been able to prescribe this treatment legally since 1 November 2018. CB1 Medical is regulated by the Care Quality Commission (CQC).</p></details>
+      <details><summary>Am I eligible?</summary><p>Generally, you'll need a diagnosed condition and to have tried at least two conventional treatments without adequate relief. Start the eligibility check and our team will review your details.</p></details>
+      <details><summary>What happens if I'm not eligible?</summary><p>If our specialist decides you're not eligible after your initial consultation, your £50 consultation fee is refunded in full.</p></details>
+      <details><summary>Do I need a referral from my GP?</summary><p>No referral is needed. We'll request a copy of your medical records (Summary Care Record) to confirm your diagnosis and treatment history.</p></details>
+      <details><summary>How much does treatment cost?</summary><p>Costs depend on your prescribed product and dose, typically from around £1.00 per day. Your consultant will discuss options to suit your budget.</p></details>
+      <details><summary>How is my prescription delivered?</summary><p>Your prescription is dispensed by a registered UK pharmacy and delivered discreetly to your home by tracked courier.</p></details>
+    </div>
+    <div class="center"><a class="btn" href="https://patient.cb1medical.com/login">Check Your Eligibility</a></div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="cta">
+  <div class="container">
+    <h2>Ready to take the first step?</h2>
+    <p>It only takes a few minutes to find out if you could benefit. Our friendly team is with you every step of the way.</p>
+    <a class="btn btn-light" href="https://patient.cb1medical.com/login">Check Your Eligibility</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot">
+      <img src="assets/cb1-logo.jpg" alt="CB1 Medical">
+      <div>📞 <a href="tel:01162731233">0116 273 1233</a> &nbsp;·&nbsp; ✉ <a href="mailto:enquiries@cb1medical.com">enquiries@cb1medical.com</a><br>Monday–Friday: 9am – 5pm</div>
+    </div>
+    <p class="disclaimer">CB1 Medical is regulated by the Care Quality Commission. Treatment is only available on prescription following assessment by a specialist consultant and is not suitable for everyone. © CB1 Medical. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="mobile-cta"><a class="btn" href="https://patient.cb1medical.com/login">Check Your Eligibility</a></div>
+
+
+<script>
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));t.classList.add('active');
+  const f=t.dataset.f;document.querySelectorAll('.review').forEach(r=>r.classList.toggle('hidden',f!=='all'&&r.dataset.s!==f));
+}));
+</script>
+</body>
+</html>
